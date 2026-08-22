@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raj Kumar — Editorial Developer Portfolio • Creative Technology</title>
+    <meta name="description"
+        content="Raj Kumar — B.Sc. Computer Science student, Web Developer, and AI Enthusiast based in Tamil Nadu, India. Specializing in Python, Flask, JavaScript, SQLite, and creative technology engineering.">
+    <meta name="keywords"
+        content="Raj Kumar, Developer Portfolio, Web Developer, AI Enthusiast, Python, Flask, JavaScript, SQLite, Pet Nexa, Tamil Nadu, India">
+    <meta name="author" content="Raj Kumar">
+
+    <!-- Google Fonts: Cormorant Garamond (Editorial Serif), Inter (Body), JetBrains Mono (Telemetry) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome 6.5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         0. CINEMATIC ATMOSPHERE & CUSTOM CURSOR
+    ===================================================== -->
+    <div class="editorial-film-grain"></div>
+    <div class="emerald-ambient-glow glow-top-right"></div>
+    <div class="emerald-ambient-glow glow-center-left"></div>
+    <div class="emerald-ambient-glow glow-bottom-right"></div>
+
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"><span class="cursor-label" id="cursorLabel"></span></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="copper-progress-line" id="scrollProgress"></div>
+
+    <!-- =====================================================
+         1. EDITORIAL STARTUP INTRO
+    ===================================================== -->
+    <div id="intro" class="cinematic-loader" aria-hidden="true">
+        <div class="loader-inner">
+            <div class="loader-meta-top">
+                <span class="mono-code">PORTFOLIO // 2026</span>
+                <span class="mono-code">CREATIVE TECHNOLOGY</span>
+            </div>
+
+            <div class="loader-center">
+                <span class="loader-sub">EDITORIAL ARCHITECTURE &bull; FULL-STACK ENGINEERING</span>
+                <h1 class="loader-title">RAJ KUMAR</h1>
+                <div class="loader-copper-track">
+                    <div class="loader-copper-fill" id="loaderFill"></div>
+                </div>
+            </div>
+
+            <div class="loader-meta-bottom">
+                <span class="loader-status" id="loaderStatusText">INITIALIZING EDITORIAL SPACE...</span>
+                <button class="skip-btn" id="skipLoaderBtn" type="button">ENTER SITE →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         2. MINIMALIST EDITORIAL NAVIGATION
+    ===================================================== -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-brand" aria-label="Raj Kumar Home">
+                <span class="brand-monogram">RK<span class="copper-dot">.</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-item">ABOUT</a>
+                <a href="#work" class="nav-item">WORK</a>
+                <a href="#skills" class="nav-item">SKILLS</a>
+                <a href="#journey" class="nav-item">JOURNEY</a>
+                <a href="#contact" class="nav-item">CONTACT</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-nav-cta">
+                    <span>CONNECT</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="mobile-toggle" id="mobileToggleBtn" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =====================================================
+             3. ASYMMETRICAL EDITORIAL HERO
+        ===================================================== -->
+        <section id="home" class="hero-section">
+            <div class="hero-layout">
+                <!-- Left Column: Editorial Moniker & Credentials -->
+                <div class="hero-left">
+                    <div class="hero-eyebrow-row">
+                        <span class="copper-eyebrow">PORTFOLIO / 2026</span>
+                        <span class="eyebrow-sep">//</span>
+                        <span class="geo-eyebrow">01 / INTRODUCTION</span>
+                    </div>
+
+                    <div class="hero-title-block">
+                        <h1 class="hero-main-title">
+                            <span class="title-raj">RAJ</span>
+                            <span class="title-kumar">KUMAR</span>
+                        </h1>
+                    </div>
+
+                    <div class="hero-credentials">
+                        <h2 class="degree-heading">B.Sc. Computer Science</h2>
+                        <p class="roles-caption">
+                            Web Developer <span class="copper-bullet">&bull;</span> AI Enthusiast <span class="copper-bullet">&bull;</span> Software Developer
+                        </p>
+                    </div>
+
+                    <div class="hero-status-pill">
+                        <span class="copper-indicator-dot"></span>
+                        <span class="status-msg">WEB / AI / SOFTWARE &bull; AVAILABLE FOR ROLES</span>
+                    </div>
+
+                    <p class="hero-narrative">
+                        Engineering practical full-stack web applications, modular Python &amp; Flask backend systems, intelligent AI diagnostics, and high-performance digital experiences with refined aesthetic discipline.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="hero-actions">
+                        <a href="#work" class="btn-copper-fill">
+                            <span>VIEW SELECTED WORK</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn-text-link">
+                            <span>GET IN TOUCH</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <button class="btn-text-link" onclick="handleResumeDownload()" type="button">
+                            <span>RESUME ↓</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Perfectly Circular Editorial Portrait Artifact -->
+                <div class="hero-right">
+                    <div class="portrait-stage" id="portraitStage">
+                        <!-- Subtle Emerald Ambient Shadow -->
+                        <div class="portrait-emerald-halo"></div>
+
+                        <!-- Thin Copper Perimeter Ring -->
+                        <div class="portrait-copper-ring"></div>
+
+                        <!-- Secondary Dark Forest Outer Ring -->
+                        <div class="portrait-forest-ring"></div>
+
+                        <!-- STRICT PERFECT CIRCULAR FRAME (50% BORDER-RADIUS) -->
+                        <div class="portrait-circle-frame">
+                            <img src="images/profile.jpg" alt="Raj Kumar — Executive Portrait"
+                                class="portrait-photo" onerror="this.src='images/profile2.jpg'">
+                            <div class="portrait-vignette-overlay"></div>
+                        </div>
+
+                        <!-- Floating Micro Notation -->
+                        <div class="portrait-notation">
+                            <span class="not-num">01</span>
+                            <span class="not-lbl">WEB &bull; AI &bull; SOFTWARE</span>
+                        </div>
+
+                        <div class="portrait-status-badge">
+                            <span class="copper-indicator-dot"></span>
+                            <span>Pursuing 3rd Year CS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Hero Micro Details Bar -->
+            <div class="hero-bottom-bar">
+                <a href="#manifesto" class="scroll-cue" aria-label="Scroll to Manifesto">
+                    <span class="cue-text">SCROLL TO EXPLORE</span>
+                    <span class="copper-stem"></span>
+                    <i class="fa-solid fa-arrow-down cue-arrow"></i>
+                </a>
+
+                <div class="hero-telemetry">
+                    <span>STACK:</span> PYTHON <span class="copper-bullet">&bull;</span> FLASK <span class="copper-bullet">&bull;</span> JAVASCRIPT <span class="copper-bullet">&bull;</span> SQLITE <span class="copper-bullet">&bull;</span> AI ADVISORS
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             4. EDITORIAL MANIFESTO STATEMENT
+        ===================================================== -->
+        <section id="manifesto" class="manifesto-section">
+            <div class="editorial-container">
+                <div class="manifesto-grid">
+                    <div class="manifesto-tag-col">
+                        <span class="copper-index-num">00</span>
+                        <span class="mono-label">PHILOSOPHY</span>
+                    </div>
+
+                    <div class="manifesto-content-col">
+                        <h2 class="grand-statement">
+                            "I build digital experiences where <span class="italic-copper">technology</span> meets <span class="italic-copper">creativity</span>."
+                        </h2>
+
+                        <div class="manifesto-columns">
+                            <p class="manifesto-lead">
+                                Where purposeful engineering meets uncompromising visual clarity. I specialize in building responsive, database-driven applications that integrate modern frontend architecture with structured Python/Flask server systems.
+                            </p>
+                            <p class="manifesto-sub">
+                                Grounded in computer science fundamentals at the undergraduate level, my workflow emphasizes clean modular logic, intuitive user interfaces, and practical artificial intelligence tools that solve real-world challenges.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             5. SECTION 01 — ABOUT ME (ASYMMETRICAL LAYOUT)
+        ===================================================== -->
+        <section id="about" class="editorial-section about-section-relative">
+            <div class="editorial-container">
+                <div class="sec-header-row">
+                    <div class="sec-number-block">
+                        <span class="copper-sec-num">01 —</span>
+                        <h2 class="sec-title">ABOUT</h2>
+                    </div>
+                    <p class="sec-caption">
+                        Undergraduate Computer Science student dedicated to full-stack web engineering, backend APIs, and applied AI systems.
+                    </p>
+                </div>
+
+                <div class="about-editorial-grid">
+                    <!-- Left Narrative Column -->
+                    <div class="about-narrative-col">
+                        <h3 class="about-lead-statement">
+                            Synthesizing strong academic fundamentals with modern full-stack development.
+                        </h3>
+
+                        <p class="about-text">
+                            I am Raj Kumar, an undergraduate Computer Science student currently in my 3rd year based in Tamil Nadu, India. My passion lies at the intersection of web technologies, Python backend services, database design, and intelligent software applications.
+                        </p>
+
+                        <p class="about-text">
+                            Over the course of my academic journey and self-directed software projects, I have developed a strong practical foundation in designing responsive user interfaces with semantic HTML5, CSS3, and JavaScript, while architecting server-side REST APIs and relational schemas using Python, Flask, and SQLite.
+                        </p>
+
+                        <!-- Architectural Pillars -->
+                        <div class="pillars-list">
+                            <div class="pillar-item">
+                                <span class="pillar-idx">01</span>
+                                <div class="pillar-body">
+                                    <strong>Clean Modular Architecture</strong>
+                                    <span>Structuring code for maintainability, clarity, and rapid scalability.</span>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <span class="pillar-idx">02</span>
+                                <div class="pillar-body">
+                                    <strong>Full-Stack Server Integration</strong>
+                                    <span>Bridging interactive client UIs with robust Python &amp; Flask backend routes.</span>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <span class="pillar-idx">03</span>
+                                <div class="pillar-body">
+                                    <strong>Relational Data Persistence</strong>
+                                    <span>Designing normalized SQLite schemas, relational queries, and CRUD workflows.</span>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <span class="pillar-idx">04</span>
+                                <div class="pillar-body">
+                                    <strong>Applied AI &amp; Diagnostic Engines</strong>
+                                    <span>Integrating rule-assisted health evaluation systems and automated advisories.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Details Column -->
+                    <div class="about-details-col">
+                        <div class="detail-box">
+                            <span class="detail-tag">ACADEMIC CREDENTIALS</span>
+                            <h4 class="detail-title">B.Sc. Computer Science</h4>
+                            <p class="detail-sub">Currently Pursuing 3rd Year &bull; Tamil Nadu, India</p>
+                            <p class="detail-desc">
+                                Core coursework: Data Structures, Object-Oriented Programming, Relational Databases, Web Technologies, and Algorithm Design.
+                            </p>
+                        </div>
+
+                        <div class="copper-divider"></div>
+
+                        <div class="detail-box">
+                            <span class="detail-tag">LOCATION &amp; COLLABORATION</span>
+                            <h4 class="detail-title">Tamil Nadu, India</h4>
+                            <p class="detail-sub">Open for Developer Roles &bull; Remote &amp; On-Site</p>
+                        </div>
+
+                        <div class="copper-divider"></div>
+
+                        <div class="detail-box">
+                            <span class="detail-tag">CORE FOCUS AREAS</span>
+                            <div class="chip-cluster">
+                                <span class="chip">Full-Stack Web</span>
+                                <span class="chip">Python / Flask</span>
+                                <span class="chip">JavaScript (ES6+)</span>
+                                <span class="chip">SQLite Databases</span>
+                                <span class="chip">AI Health Engines</span>
+                                <span class="chip">Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             6. SECTION 02 — SKILLS (EDITORIAL INTERACTIVE LIST)
+        ===================================================== -->
+        <section id="skills" class="editorial-section">
+            <div class="editorial-container">
+                <div class="sec-header-row">
+                    <div class="sec-number-block">
+                        <span class="copper-sec-num">02 —</span>
+                        <h2 class="sec-title">SKILLS</h2>
+                    </div>
+                    <p class="sec-caption">
+                        Core technical competencies, programming disciplines, and architectural practices.
+                    </p>
+                </div>
+
+                <!-- Interactive Vertical List -->
+                <div class="expertise-vertical-list" id="expertiseList">
+                    <!-- 01 HTML / CSS -->
+                    <div class="exp-item-row" data-index="01">
+                        <span class="exp-item-num">01</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">HTML / CSS</h3>
+                            <span class="exp-item-cat">SEMANTIC STRUCTURE &bull; RESPONSIVE UI</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Crafting semantic, accessible HTML5 structures, customized layouts, modern CSS variables, and fluid responsive design across all viewports.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+
+                    <!-- 02 JavaScript -->
+                    <div class="exp-item-row" data-index="02">
+                        <span class="exp-item-num">02</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">JAVASCRIPT</h3>
+                            <span class="exp-item-cat">ES6+ &bull; ASYNC PROGRAMMING &bull; DOM</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Developing dynamic client-side interactions, state management, asynchronous REST API data fetching, and micro-animations.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+
+                    <!-- 03 Python -->
+                    <div class="exp-item-row" data-index="03">
+                        <span class="exp-item-num">03</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">PYTHON</h3>
+                            <span class="exp-item-cat">CORE LOGIC &bull; DATA STRUCTURES</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Writing clean, modular Python code for backend routing, algorithmic data evaluation, automation scripts, and server workflows.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+
+                    <!-- 04 Flask -->
+                    <div class="exp-item-row" data-index="04">
+                        <span class="exp-item-num">04</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">FLASK</h3>
+                            <span class="exp-item-cat">BACKEND SERVERS &bull; REST APIS</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Architecting server-side logic, routing pipelines, request-response handling, session management, and microservice APIs with Python and Flask.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+
+                    <!-- 05 AI & Diagnostics -->
+                    <div class="exp-item-row" data-index="05">
+                        <span class="exp-item-num">05</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">AI &amp; DIAGNOSTICS</h3>
+                            <span class="exp-item-cat">DIAGNOSTIC RULE ENGINES</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Designing expert decision trees, health evaluation algorithms, and intelligent automated advisors integrated into web platforms.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+
+                    <!-- 06 SQLite -->
+                    <div class="exp-item-row" data-index="06">
+                        <span class="exp-item-num">06</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">SQLITE</h3>
+                            <span class="exp-item-cat">DATA MODELING &bull; PERSISTENCE</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Structuring normalized relational database schemas, handling table relationships, managing queries, and ensuring data integrity.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+
+                    <!-- 07 Git / GitHub -->
+                    <div class="exp-item-row" data-index="07">
+                        <span class="exp-item-num">07</span>
+                        <div class="exp-item-main">
+                            <h3 class="exp-item-heading">GIT / GITHUB</h3>
+                            <span class="exp-item-cat">VERSION CONTROL &bull; WORKFLOWS</span>
+                        </div>
+                        <p class="exp-item-desc">
+                            Managing branches, version histories, clean commit pipelines, and collaborative software engineering repositories.
+                        </p>
+                        <div class="exp-item-indicator"><span class="copper-indicator-dot"></span><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             7. SECTION 03 — SELECTED WORK (CINEMATIC SHOWCASE)
+        ===================================================== -->
+        <section id="work" class="editorial-section">
+            <div class="editorial-container">
+                <div class="sec-header-row">
+                    <div class="sec-number-block">
+                        <span class="copper-sec-num">03 —</span>
+                        <h2 class="sec-title">SELECTED WORK</h2>
+                    </div>
+                    <p class="sec-caption">
+                        Flagship full-stack platforms and interactive web applications engineered with Python, Flask, JavaScript, and SQLite.
+                    </p>
+                </div>
+
+                <div class="cinematic-project-showcase">
+
+                    <!-- ==========================================
+                         FLAGSHIP CASE STUDY 01: PET NEXA
+                    ========================================== -->
+                    <article class="project-showcase-entry" id="petNovaProject">
+                        <div class="project-showcase-grid">
+                            <!-- Left: Large Cinematic Frame -->
+                            <div class="project-media-wrapper" onclick="openProjectModal('petNova')">
+                                <div class="cinematic-frame">
+                                    <img src="images/pet-nexa-showcase.jpg" alt="PET NEXA AI-Powered Pet Care Platform"
+                                        class="showcase-img" onerror="this.src='images/pet-nova.jpg'">
+                                    <div class="emerald-overlay-interactive">
+                                        <span class="overlay-action-badge">
+                                            <i class="fa-solid fa-play"></i>
+                                            <span>EXPLORE CASE STUDY &bull; SIMULATOR ↗</span>
+                                        </span>
+                                    </div>
+                                    <div class="corner-project-tag">FLAGSHIP // AI ECOSYSTEM</div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Project Story & Details -->
+                            <div class="project-story-col">
+                                <div class="proj-eyebrow-row">
+                                    <span class="proj-num">01</span>
+                                    <span class="proj-tag-label">AI PET CARE PLATFORM</span>
+                                </div>
+
+                                <h3 class="proj-headline">PET NEXA</h3>
+                                <h4 class="proj-subline">AI-Powered Multi-Service Pet Platform</h4>
+
+                                <p class="proj-lead-desc">
+                                    A comprehensive digital platform designed to integrate multiple pet services into a single unified system, connecting pet owners with grooming bookings, veterinary specialist consultations, an e-commerce shop, and an intelligent AI Health Advisor.
+                                </p>
+
+                                <!-- Mature CONCEPT / FEATURES / TECHNOLOGY / RESULT Breakdown -->
+                                <div class="case-phases-grid">
+                                    <div class="phase-box">
+                                        <span class="phase-label">CONCEPT</span>
+                                        <p>Eliminate fragmented pet management by unifying health diagnostics, service bookings, and product retail into an accessible web platform.</p>
+                                    </div>
+                                    <div class="phase-box">
+                                        <span class="phase-label">FEATURES</span>
+                                        <p>Pet grooming booking, specialist consultation scheduling, dog &amp; cat product shop, and automated AI health evaluation telemetry.</p>
+                                    </div>
+                                    <div class="phase-box">
+                                        <span class="phase-label">TECHNOLOGY</span>
+                                        <p>Engineered with Python and Flask backend APIs, SQLite for relational data persistence, and dynamic JavaScript client logic.</p>
+                                    </div>
+                                    <div class="phase-box">
+                                        <span class="phase-label">RESULT</span>
+                                        <p>A responsive, full-featured platform complete with an AI diagnostic advisor evaluating pet vitals in real time.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Tech Stack Chips -->
+                                <div class="proj-tech-stack">
+                                    <span class="tech-chip">HTML</span>
+                                    <span class="tech-chip">CSS</span>
+                                    <span class="tech-chip">JavaScript</span>
+                                    <span class="tech-chip">Python</span>
+                                    <span class="tech-chip">Flask</span>
+                                    <span class="tech-chip">SQLite</span>
+                                </div>
+
+                                <!-- Actions -->
+                                <div class="proj-actions-row">
+                                    <button class="btn-copper-fill" onclick="openProjectModal('petNova')">
+                                        <span>EXPLORE DEMO ↗</span>
+                                    </button>
+                                    <button class="btn-drawer-trigger" onclick="toggleCaseStudy('petNovaDrawer')">
+                                        <span>WHAT I LEARNED</span>
+                                        <i class="fa-solid fa-chevron-down caret-icon"></i>
+                                    </button>
+                                </div>
+
+                                <!-- Expandable Drawer -->
+                                <div class="editorial-drawer" id="petNovaDrawer">
+                                    <div class="drawer-inner-box">
+                                        <h5>Key Engineering Takeaways:</h5>
+                                        <ul class="drawer-list">
+                                            <li><strong>Full-Stack Architecture:</strong> Connected frontend templates cleanly with Flask endpoints and session handling.</li>
+                                            <li><strong>Database Schema Design:</strong> Modeled relational tables in SQLite for appointment bookings, user orders, and inventory.</li>
+                                            <li><strong>AI Diagnostic Logic:</strong> Formulated rule-based health telemetry algorithms for instant pet symptom evaluation.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 02: ROYAL ROSE MILK
+                    ========================================== -->
+                    <article class="project-showcase-entry" id="royalRoseProject">
+                        <div class="project-showcase-grid">
+                            <!-- Left: Large Cinematic Frame -->
+                            <div class="project-media-wrapper" onclick="openProjectModal('royalRose')">
+                                <div class="cinematic-frame">
+                                    <img src="images/royal-rose-milk.jpg" alt="ROYAL ROSE MILK Brand Showcase"
+                                        class="showcase-img">
+                                    <div class="emerald-overlay-interactive">
+                                        <span class="overlay-action-badge">
+                                            <i class="fa-solid fa-play"></i>
+                                            <span>EXPLORE CASE STUDY &bull; CUSTOMIZER ↗</span>
+                                        </span>
+                                    </div>
+                                    <div class="corner-project-tag">BRAND // SENSORY UI</div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Project Story & Details -->
+                            <div class="project-story-col">
+                                <div class="proj-eyebrow-row">
+                                    <span class="proj-num">02</span>
+                                    <span class="proj-tag-label">INTERACTIVE BRAND EXPERIENCE</span>
+                                </div>
+
+                                <h3 class="proj-headline">ROYAL ROSE MILK</h3>
+                                <h4 class="proj-subline">Immersive Product Showcase &amp; Customizer</h4>
+
+                                <p class="proj-lead-desc">
+                                    A visually rich digital experience created for an artisanal rose-flavoured milk brand, featuring interactive animations, dynamic Damascus rose blend formulation customizers, and sensory storytelling.
+                                </p>
+
+                                <div class="case-phases-grid">
+                                    <div class="phase-box">
+                                        <span class="phase-label">CONCEPT</span>
+                                        <p>Create a luxury sensory digital presence that allows consumers to customize their bottle blend and explore heritage ingredients.</p>
+                                    </div>
+                                    <div class="phase-box">
+                                        <span class="phase-label">FEATURES</span>
+                                        <p>Interactive hero visual cues, real-time bottle formulation customizer, shopping cart interaction, and ingredient storytelling.</p>
+                                    </div>
+                                    <div class="phase-box">
+                                        <span class="phase-label">TECHNOLOGY</span>
+                                        <p>Built with semantic HTML5, Tailwind CSS utility architecture, and state-driven Vanilla JavaScript formulation logic.</p>
+                                    </div>
+                                    <div class="phase-box">
+                                        <span class="phase-label">RESULT</span>
+                                        <p>A 100% responsive product showcase with live price calculations and 60fps micro-animations.</p>
+                                    </div>
+                                </div>
+
+                                <div class="proj-tech-stack">
+                                    <span class="tech-chip">HTML5</span>
+                                    <span class="tech-chip">CSS3</span>
+                                    <span class="tech-chip">JavaScript (ES6+)</span>
+                                    <span class="tech-chip">Tailwind CSS</span>
+                                    <span class="tech-chip">UI/UX Design</span>
+                                </div>
+
+                                <div class="proj-actions-row">
+                                    <button class="btn-copper-fill" onclick="openProjectModal('royalRose')">
+                                        <span>EXPLORE DEMO ↗</span>
+                                    </button>
+                                    <button class="btn-drawer-trigger" onclick="toggleCaseStudy('royalRoseDrawer')">
+                                        <span>WHAT I LEARNED</span>
+                                        <i class="fa-solid fa-chevron-down caret-icon"></i>
+                                    </button>
+                                </div>
+
+                                <div class="editorial-drawer" id="royalRoseDrawer">
+                                    <div class="drawer-inner-box">
+                                        <h5>Key Engineering Takeaways:</h5>
+                                        <ul class="drawer-list">
+                                            <li><strong>Luxury Visual Systems:</strong> Crafted customized dark-mode color palettes, atmospheric glows, and glass surfaces.</li>
+                                            <li><strong>Client-Side State:</strong> Engineered interactive flavor customizers calculating live price adjustments and flavor profiles.</li>
+                                            <li><strong>Performance:</strong> Maintained 60fps animations and lightweight, accessible DOM structures across all devices.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             8. SECTION 04 — THE JOURNEY (VERTICAL EDITORIAL TIMELINE)
+        ===================================================== -->
+        <section id="journey" class="editorial-section">
+            <div class="editorial-container">
+                <div class="sec-header-row">
+                    <div class="sec-number-block">
+                        <span class="copper-sec-num">04 —</span>
+                        <h2 class="sec-title">THE JOURNEY</h2>
+                    </div>
+                    <p class="sec-caption">
+                        Chronological evolution in computer science education, full-stack software development, and AI engineering.
+                    </p>
+                </div>
+
+                <div class="timeline-cinematic-wrapper">
+                    <div class="timeline-copper-spine"></div>
+
+                    <!-- Milestone 1 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year-col">
+                            <span class="year-serif">2024</span>
+                            <span class="copper-node"></span>
+                        </div>
+                        <div class="timeline-card">
+                            <span class="t-tag">ACADEMIC FOUNDATION</span>
+                            <h3 class="t-title">Started Computer Science Journey</h3>
+                            <p class="t-desc">
+                                Commenced undergraduate computer science studies in Tamil Nadu, India. Built a rigorous foundation in core computer science fundamentals: Data Structures, Object-Oriented Programming, Algorithms, and Relational Database Systems.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year-col">
+                            <span class="year-serif">2025</span>
+                            <span class="copper-node"></span>
+                        </div>
+                        <div class="timeline-card">
+                            <span class="t-tag">FULL-STACK EXPANSION</span>
+                            <h3 class="t-title">Web Development &amp; Python</h3>
+                            <p class="t-desc">
+                                Mastered semantic frontend development with HTML5, CSS3, and dynamic JavaScript (ES6+). Expanded into backend engineering using Python and Flask, architecting database-driven web systems with SQLite.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year-col">
+                            <span class="year-serif">2026</span>
+                            <span class="copper-node active-node"></span>
+                        </div>
+                        <div class="timeline-card active-card">
+                            <span class="t-tag copper-tag">FLAGSHIP PLATFORM</span>
+                            <h3 class="t-title">AI + Flask + Pet Nexa</h3>
+                            <p class="t-desc">
+                                Architected Pet Nexa, integrating grooming bookings, specialist appointments, an e-commerce shop, and an intelligent AI Pet Health Advisor rule engine into a comprehensive digital ecosystem.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="timeline-row">
+                        <div class="timeline-year-col">
+                            <span class="year-serif">NOW</span>
+                            <span class="copper-node"></span>
+                        </div>
+                        <div class="timeline-card">
+                            <span class="t-tag">CURRENT HORIZON</span>
+                            <h3 class="t-title">Building and Learning</h3>
+                            <p class="t-desc">
+                                Currently in 3rd year B.Sc. Computer Science. Continuously exploring advanced AI developer tooling, refining full-stack architecture, and open for software engineering roles and internships.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             9. SECTION 05 — CONTACT ("LET'S CREATE")
+        ===================================================== -->
+        <section id="contact" class="editorial-section contact-editorial-section">
+            <div class="editorial-container">
+                <div class="contact-dramatic-layout">
+                    <!-- Left: Enormous Statement -->
+                    <div class="contact-statement-col">
+                        <div class="sec-number-block" style="margin-bottom: 24px;">
+                            <span class="copper-sec-num">05 —</span>
+                            <span class="mono-label">CONTACT</span>
+                        </div>
+
+                        <h2 class="contact-giant-headline">
+                            LET'S<br>
+                            <span class="italic-copper">CREATE.</span>
+                        </h2>
+
+                        <p class="contact-narrative-sub">
+                            Have an internship opportunity, software development role, or creative technology project to discuss? Reach out directly via email or phone.
+                        </p>
+
+                        <div class="contact-location-tag">
+                            <span class="copper-indicator-dot"></span>
+                            <span>Tamil Nadu, India &bull; Open for Remote &amp; On-Site Roles</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Large Circular Interaction Button & Channels -->
+                    <div class="contact-channels-col">
+                        <!-- Large Circular Contact Button -->
+                        <a href="mailto:vikneshvaren2@gmail.com?subject=Project%20/%20Opportunity%20Inquiry%20for%20Raj%20Kumar"
+                            class="circular-contact-trigger" aria-label="Email Raj Kumar directly">
+                            <div class="circle-btn-content">
+                                <span class="circle-btn-text">CONTACT ME</span>
+                                <span class="circle-btn-arrow">↗</span>
+                            </div>
+                        </a>
+
+                        <!-- Direct Channel Cards -->
+                        <div class="channel-cards-stack">
+                            <a href="mailto:vikneshvaren2@gmail.com" class="channel-card-row">
+                                <div>
+                                    <span class="ch-tag">DIRECT EMAIL</span>
+                                    <strong class="ch-val">vikneshvaren2@gmail.com</strong>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square ch-icon"></i>
+                            </a>
+
+                            <a href="https://wa.me/919445437069?text=Hi%20Raj%20Kumar,%20I%20viewed%20your%20portfolio%20and%20would%20like%20to%20connect!"
+                                target="_blank" rel="noopener noreferrer" class="channel-card-row">
+                                <div>
+                                    <span class="ch-tag">PHONE &bull; WHATSAPP</span>
+                                    <strong class="ch-val">+91 9445437069</strong>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square ch-icon"></i>
+                            </a>
+                        </div>
+
+                        <!-- Quick Copy Chips -->
+                        <div class="quick-copy-strip">
+                            <span class="copy-prefix">Quick Copy:</span>
+                            <button class="copy-pill" onclick="copyContactInfo('vikneshvaren2@gmail.com', 'Email copied to clipboard!')">
+                                <i class="fa-regular fa-copy"></i> vikneshvaren2@gmail.com
+                            </button>
+                            <button class="copy-pill" onclick="copyContactInfo('+919445437069', 'Phone number copied to clipboard!')">
+                                <i class="fa-solid fa-phone"></i> +91 9445437069
+                            </button>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="social-links-strip">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-text-link">
+                                <i class="fa-brands fa-github"></i> GITHUB ↗
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-text-link">
+                                <i class="fa-brands fa-linkedin-in"></i> LINKEDIN ↗
+                            </a>
+                            <a href="https://wa.me/919445437069" target="_blank" rel="noopener noreferrer" class="social-text-link">
+                                <i class="fa-brands fa-whatsapp"></i> WHATSAPP ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         10. MINIMALIST FOOTER
+    ===================================================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <span class="footer-monogram">RAJ KUMAR</span>
+                <p class="footer-credentials">
+                    B.Sc. Computer Science &bull; Web Developer &bull; AI Enthusiast
+                </p>
+            </div>
+
+            <div class="footer-center">
+                <p>&copy; 2026 Raj Kumar. All rights reserved.</p>
+            </div>
+
+            <div class="footer-right">
+                <a href="#home" class="btn-top-link">BACK TO TOP ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================
+         11. INTERACTIVE PROJECT MODAL & SIMULATOR
+    ===================================================== -->
+    <div class="cinematic-modal-backdrop" id="projectModalBackdrop" onclick="closeProjectModal(event)" aria-hidden="true">
+        <div class="cinematic-modal-window" onclick="event.stopPropagation()">
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <div>
+                    <span class="modal-badge-tag" id="modalBadge">PROJECT SHOWCASE</span>
+                    <h3 class="modal-title-text" id="modalTitle">PET NEXA</h3>
+                </div>
+                <button class="modal-close-button" onclick="closeProjectModal()" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Modal Tabs -->
+            <div class="modal-tab-bar">
+                <button class="tab-btn active" id="tabBtnOverview" onclick="switchModalTab('tabOverview')">
+                    01 // OVERVIEW
+                </button>
+                <button class="tab-btn" id="tabBtnSimulator" onclick="switchModalTab('tabSimulator')">
+                    02 // LIVE SIMULATOR
+                </button>
+                <button class="tab-btn" id="tabBtnFeatures" onclick="switchModalTab('tabFeatures')">
+                    03 // FEATURES MATRIX
+                </button>
+                <button class="tab-btn" id="tabBtnCode" onclick="switchModalTab('tabCode')">
+                    04 // ARCHITECTURE
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body-area">
+                <!-- TAB 1: OVERVIEW -->
+                <div class="tab-pane active" id="tabOverview">
+                    <div class="modal-overview-grid">
+                        <div class="modal-image-box">
+                            <img id="modalHeroImg" src="images/pet-nexa-showcase.jpg" alt="Project Visual Preview">
+                        </div>
+                        <div class="modal-text-box">
+                            <h4 id="modalOverviewHeading" class="modal-subheading">Full-Stack Architecture</h4>
+                            <p id="modalOverviewDesc" class="modal-paragraph">Overview description.</p>
+                            <div class="modal-spec-grid" id="modalSpecGrid">
+                                <!-- Injected dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: LIVE SIMULATOR -->
+                <div class="tab-pane" id="tabSimulator">
+                    <div id="simulatorContainer" class="simulator-box">
+                        <!-- Loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- TAB 3: FEATURES MATRIX -->
+                <div class="tab-pane" id="tabFeatures">
+                    <div class="features-grid" id="modalFeaturesGrid">
+                        <!-- Injected dynamically -->
+                    </div>
+                </div>
+
+                <!-- TAB 4: ARCHITECTURE -->
+                <div class="tab-pane" id="tabCode">
+                    <div class="code-container">
+                        <div class="code-top">
+                            <span class="code-file-name" id="codeLangTitle"><i class="fa-solid fa-terminal"></i> FLASK_API_ROUTING.PY</span>
+                            <button class="copy-code-action" onclick="copySnippet()"><i class="fa-regular fa-copy"></i> COPY CODE</button>
+                        </div>
+                        <pre class="code-view"><code id="modalCodeSnippet"># Backend Architecture Pipeline</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="modal-footer-bar">
+                <span class="modal-note"><i class="fa-solid fa-code"></i> Engineered with precision architecture by Raj Kumar</span>
+                <button class="btn-copper-fill" onclick="closeProjectModal()">CLOSE DEMO</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toastNotification" class="copper-toast-popup" aria-live="polite">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMessage">Copied to clipboard!</span>
+    </div>
+
+    <!-- Script Engine -->
+    <script src="script.js"></script>
+</body>
+
+</html>
